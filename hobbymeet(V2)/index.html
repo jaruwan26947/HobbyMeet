@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>HobbyMeet</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+
+  <div class="mobile">
+
+    <!-- WELCOME -->
+    <section class="screen active" id="welcome">
+
+      <div class="welcome-content">
+
+        <h1>HobbyMeet</h1>
+
+        <p class="subtitle">
+          หาเพื่อนใหม่<br>
+          จากสิ่งที่คุณชอบ
+        </p>
+
+        <img class="welcome-img"
+          src="https://cdn-icons-png.flaticon.com/512/4140/4140048.png">
+
+        <div class="dots">
+          <span class="dot active-dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+
+        <button id="startBtn" class="primary-btn">
+          เริ่มต้นใช้งาน
+        </button>
+
+        <p class="login-text">
+          มีบัญชีอยู่แล้ว?
+          <span id="goLogin">
+            เข้าสู่ระบบ
+          </span>
+        </p>
+
+      </div>
+
+    </section>
+
+    <!-- LOGIN -->
+    <section class="screen" id="login">
+
+      <div class="login-container">
+
+        <h1 class="login-title">
+          เข้าสู่ระบบ
+        </h1>
+
+        <p class="login-sub">
+          ยินดีต้อนรับกลับ 👋
+        </p>
+
+        <input type="text" id="nameInput" placeholder="ชื่อของคุณ" class="input-box">
+
+        <input type="email" id="emailInput" placeholder="อีเมล" class="input-box">
+
+        <input type="password" id="passwordInput" placeholder="รหัสผ่าน" class="input-box">
+
+        <button class="primary-btn" id="loginBtn">
+          เข้าสู่ระบบ
+        </button>
+
+        <button class="ghost-btn" id="backWelcomeBtn">
+          ← กลับ
+        </button>
+
+      </div>
+
+    </section>
+
+    <!-- INTEREST -->
+    <section class="screen" id="interest">
+
+      <div class="top">
+        <button class="back-btn" id="backBtn">←</button>
+      </div>
+
+      <h2>เลือกสิ่งที่คุณสนใจ</h2>
+
+      <p class="small-text">
+        เพื่อให้เราแนะนำเพื่อนที่เหมาะกับคุณ
+      </p>
+
+      <div class="interest-grid">
+
+        <div class="interest-card" data-interest="กีฬา">
+          <div class="emoji">🏀</div>
+          กีฬา
+        </div>
+
+        <div class="interest-card" data-interest="เล่นเกม">
+          <div class="emoji">🎮</div>
+          เล่นเกม
+        </div>
+
+        <div class="interest-card" data-interest="คาเฟ่">
+          <div class="emoji">☕</div>
+          คาเฟ่
+        </div>
+
+        <div class="interest-card" data-interest="ดูหนัง">
+          <div class="emoji">🎬</div>
+          ดูหนัง
+        </div>
+
+        <div class="interest-card" data-interest="เที่ยว">
+          <div class="emoji">🧳</div>
+          เที่ยว
+        </div>
+
+        <div class="interest-card" data-interest="ฟังเพลง">
+          <div class="emoji">🎧</div>
+          ฟังเพลง
+        </div>
+
+      </div>
+
+      <button class="primary-btn" id="nextBtn">
+        ต่อไป
+      </button>
+
+    </section>
+
+    <!-- HOME -->
+    <section class="screen app-screen" id="home">
+
+      <div class="header">
+
+        <div>
+          <h2>
+            👋 สวัสดี
+            <span id="homeName">จูน</span>!
+          </h2>
+
+          <p>
+            มาดูเพื่อนที่มีกิจกรรมใกล้คุณกัน
+          </p>
+        </div>
+
+      </div>
+
+      <h3 class="section-title">
+        คนที่คุณอาจสนใจ
+      </h3>
+
+      <div class="people-list">
+
+  <div class="person-card">
+    <img class="person-img" src="https://i.pravatar.cc/300?img=5">
+
+    <div class="person-info">
+      <div class="row">
+        <h3>มิน, 22</h3>
+        <span class="online"></span>
+      </div>
+
+      <p class="location-text">📍 ปทุมธานี</p>
+
+      <div class="tags">
+        <span>คาเฟ่</span>
+        <span>ถ่ายรูป</span>
+      </div>
+
+      <p>ชอบไปคาเฟ่ ถ่ายรูป</p>
+
+      <div class="buttons">
+        <button class="chat-btn openChatBtn" data-name="มิน">💬 แชท</button>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="person-card">
+    <img class="person-img" src="https://i.pravatar.cc/300?img=12">
+
+    <div class="person-info">
+      <div class="row">
+        <h3>เจมส์, 24</h3>
+        <span class="online"></span>
+      </div>
+
+      <p class="location-text">📍 กรุงเทพ</p>
+
+      <div class="tags">
+        <span>เกม</span>
+        <span>กาแฟ</span>
+      </div>
+
+      <p>สายเกมเมอร์ ชอบคุยชิล ๆ</p>
+
+      <div class="buttons">
+        <button class="chat-btn openChatBtn" data-name="เจมส์">💬 แชท</button>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="person-card">
+    <img class="person-img" src="https://i.pravatar.cc/300?img=32">
+
+    <div class="person-info">
+      <div class="row">
+        <h3>ฟ้า, 21</h3>
+        <span class="online"></span>
+      </div>
+
+      <p class="location-text">📍 อยุธยา</p>
+
+      <div class="tags">
+        <span>เพลง</span>
+        <span>เที่ยว</span>
+      </div>
+
+      <p>ชอบฟังเพลงและเดินเล่น</p>
+
+      <div class="buttons">
+        <button class="chat-btn openChatBtn" data-name="ฟ้า">💬 แชท</button>
+      </div>
+    </div>
+  </div>
+
+</div>
+    </section>
+
+    <!-- ACTIVITY -->
+    <section class="screen app-screen" id="activity">
+
+      <!-- Header row -->
+      <div class="activity-header-row">
+        <h2>กิจกรรม</h2>
+        <button class="create-act-btn" id="openCreateActivity">+ สร้าง</button>
+      </div>
+
+      <!-- กิจกรรมที่เข้าร่วม -->
+      <div id="joinedSection" style="display:none; margin-bottom:20px;">
+        <h3 class="section-title" style="margin-top:0;">กิจกรรมของฉัน</h3>
+        <div id="joinedList" class="joined-list"></div>
+      </div>
+
+      <h3 class="section-title">กิจกรรมทั้งหมด</h3>
+
+      <!-- Dynamic activity list -->
+      <div id="allActivityList">
+
+        <!-- Activity Card 1 -->
+        <div class="activity-card">
+          <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1200&auto=format&fit=crop">
+          <div class="activity-content">
+            <div class="join-count">5 เข้าร่วม</div>
+            <div class="gender-badge badge-all">👥 ทุกเพศ</div>
+            <h3>วิ่งสวนสาธารณะ</h3>
+            <p>วันนี้ 18:00 น.</p>
+            <div class="activity-member-avatars">
+              <img src="https://i.pravatar.cc/40?img=5">
+              <img src="https://i.pravatar.cc/40?img=12">
+              <img src="https://i.pravatar.cc/40?img=32">
+              <span class="more-count">+2</span>
+            </div>
+            <div class="activity-buttons">
+              <button class="join-btn" data-activity="วิ่งสวนสาธารณะ" data-joined="false">เข้าร่วม</button>
+              <button class="group-chat-btn openGroupChatBtn" data-activity="วิ่งสวนสาธารณะ">💬 แชทกลุ่ม</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Activity Card 2 -->
+        <div class="activity-card">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1200&auto=format&fit=crop">
+          <div class="activity-content">
+            <div class="join-count">3 เข้าร่วม</div>
+            <div class="gender-badge badge-female">👩 หญิงอย่างเดียว</div>
+            <h3>นัดชิมคาเฟ่ย่านลาดพร้าว</h3>
+            <p>พรุ่งนี้ 10:00 น.</p>
+            <div class="activity-member-avatars">
+              <img src="https://i.pravatar.cc/40?img=9">
+              <img src="https://i.pravatar.cc/40?img=20">
+              <span class="more-count">+1</span>
+            </div>
+            <div class="activity-buttons">
+              <button class="join-btn" data-activity="นัดชิมคาเฟ่ย่านลาดพร้าว" data-joined="false">เข้าร่วม</button>
+              <button class="group-chat-btn openGroupChatBtn" data-activity="นัดชิมคาเฟ่ย่านลาดพร้าว">💬 แชทกลุ่ม</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Activity Card 3 -->
+        <div class="activity-card">
+          <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=1200&auto=format&fit=crop">
+          <div class="activity-content">
+            <div class="join-count">8 เข้าร่วม</div>
+            <div class="gender-badge badge-all">👥 ทุกเพศ</div>
+            <h3>ฟังเพลงริมน้ำ</h3>
+            <p>เสาร์นี้ 17:30 น.</p>
+            <div class="activity-member-avatars">
+              <img src="https://i.pravatar.cc/40?img=3">
+              <img src="https://i.pravatar.cc/40?img=15">
+              <img src="https://i.pravatar.cc/40?img=22">
+              <span class="more-count">+5</span>
+            </div>
+            <div class="activity-buttons">
+              <button class="join-btn" data-activity="ฟังเพลงริมน้ำ" data-joined="false">เข้าร่วม</button>
+              <button class="group-chat-btn openGroupChatBtn" data-activity="ฟังเพลงริมน้ำ">💬 แชทกลุ่ม</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CREATE ACTIVITY MODAL -->
+    <div class="modal-overlay hidden" id="createActivityModal">
+      <div class="modal-sheet">
+
+        <div class="modal-handle"></div>
+        <h3 class="modal-title">สร้างกิจกรรม</h3>
+
+        <!-- ชื่อ -->
+        <label class="field-label">ชื่อกิจกรรม</label>
+        <input type="text" id="actName" class="input-box" placeholder="เช่น ปั่นจักรยานริมคลอง">
+
+        <!-- รายละเอียด -->
+        <label class="field-label">รายละเอียด</label>
+        <textarea id="actDesc" class="input-box" rows="2" placeholder="บอกเล่าสั้น ๆ..."></textarea>
+
+        <!-- วันเวลา -->
+        <label class="field-label">วันและเวลา</label>
+        <input type="datetime-local" id="actDatetime" class="input-box">
+
+        <!-- สถานที่ -->
+        <label class="field-label">สถานที่</label>
+        <input type="text" id="actPlace" class="input-box" placeholder="เช่น สวนลุมพินี">
+
+        <!-- เพศที่รับ -->
+        <label class="field-label">รับเฉพาะเพศ</label>
+        <div class="gender-options">
+          <button class="gender-opt active-gender" data-gender="all">👥 ทุกเพศ</button>
+          <button class="gender-opt" data-gender="male">👨 ชายอย่างเดียว</button>
+          <button class="gender-opt" data-gender="female">👩 หญิงอย่างเดียว</button>
+        </div>
+
+        <!-- รูปจาก URL -->
+        <label class="field-label">รูปภาพ (URL)</label>
+        <input type="url" id="actImg" class="input-box" placeholder="https://... (ไม่บังคับ)">
+
+        <div style="display:flex; gap:10px; margin-top:20px;">
+          <button class="ghost-btn" id="cancelCreateActivity" style="flex:1; margin:0;">ยกเลิก</button>
+          <button class="primary-btn" id="submitCreateActivity" style="flex:2; margin:0;">✓ สร้างกิจกรรม</button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- GROUP CHAT -->
+    <section class="screen app-screen" id="groupchat">
+
+      <div class="chat-header">
+        <button id="backToActivity" class="back-btn">←</button>
+        <div class="group-icon">👥</div>
+        <div>
+          <h3 id="groupChatName">วิ่งสวนสาธารณะ</h3>
+          <p class="online-text" id="groupMemberCount">● 5 สมาชิก</p>
+        </div>
+      </div>
+
+      <div class="messages" id="groupMessages"></div>
+
+      <div class="chat-input">
+        <input type="text" id="groupChatText" placeholder="พิมพ์ข้อความในกลุ่ม...">
+        <button id="groupSendBtn">➤</button>
+      </div>
+
+    </section>
+
+    <!-- CHAT LIST -->
+    <section class="screen app-screen" id="chatlist">
+
+      <h2>แชท</h2>
+
+      <div class="chatlist-container" id="chatlistContainer">
+
+        <div class="chatlist-item" data-name="มิน" data-avatar="https://i.pravatar.cc/150?img=5">
+          <img class="chatlist-avatar" src="https://i.pravatar.cc/150?img=5">
+          <div class="chatlist-info">
+            <div class="chatlist-row">
+              <span class="chatlist-name">มิน</span>
+              <span class="chatlist-time">17 นาที</span>
+            </div>
+            <p class="chatlist-preview" id="preview-มิน">ไปคาเฟ่กันมั้ย ☕</p>
+          </div>
+          <span class="online-dot-sm"></span>
+        </div>
+
+        <div class="chatlist-item" data-name="เจมส์" data-avatar="https://i.pravatar.cc/150?img=12">
+          <img class="chatlist-avatar" src="https://i.pravatar.cc/150?img=12">
+          <div class="chatlist-info">
+            <div class="chatlist-row">
+              <span class="chatlist-name">เจมส์</span>
+              <span class="chatlist-time">27 นาที</span>
+            </div>
+            <p class="chatlist-preview" id="preview-เจมส์">สวัสดี! เล่นเกมอะไรอยู่บ้าง? 🎮</p>
+          </div>
+          <span class="online-dot-sm"></span>
+        </div>
+
+        <div class="chatlist-item" data-name="ฟ้า" data-avatar="https://i.pravatar.cc/150?img=32">
+          <img class="chatlist-avatar" src="https://i.pravatar.cc/150?img=32">
+          <div class="chatlist-info">
+            <div class="chatlist-row">
+              <span class="chatlist-name">ฟ้า</span>
+              <span class="chatlist-time">2 ชั่วโมง</span>
+            </div>
+            <p class="chatlist-preview" id="preview-ฟ้า">หวัดดีนะ 🎵 ชอบฟังเพลงแนวไหนบ้าง?</p>
+          </div>
+          <span class="online-dot-sm"></span>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- CHAT -->
+    <section class="screen app-screen" id="chat">
+
+        <div class="chat-header">
+
+            <button id="backToHome" class="back-btn">←</button>
+
+            <img class="chat-avatar" src="https://i.pravatar.cc/150?img=5">
+
+            <div>
+                <h3 id="chatName">มิน</h3>
+                <p class="online-text">● ออนไลน์</p>
+            </div>
+
+        </div>
+
+
+        <!-- messages -->
+        <div class="messages" id="messages">
+
+            <div class="message left">
+            ไปคาเฟ่กันมั้ย ☕
+            </div>
+
+            <div class="message right">
+            ได้เลย 😊
+            </div>
+
+        </div>
+
+
+        <!-- input -->
+        <div class="chat-input">
+
+            <input
+            type="text"
+            id="chatText"
+            placeholder="พิมพ์ข้อความ..."
+            >
+
+            <button id="sendBtn">
+            ➤
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- PROFILE -->
+    <section class="screen app-screen" id="profile">
+
+      <div class="profile-top">
+
+        <label for="uploadPhoto">
+
+          <img class="profile-big" id="profileImage"
+            src="https://i.pravatar.cc/300?img=32">
+
+        </label>
+
+        <input type="file" id="uploadPhoto" accept="image/*" hidden>
+
+        <h2 id="profileName">
+          จูน, 21
+        </h2>
+
+        <p id="profileLocation">
+          ปทุมธานี, ประเทศไทย
+        </p>
+
+      </div>
+
+      <div class="profile-card">
+
+        <h3>แก้ไขโปรไฟล์</h3>
+
+        <input type="text" id="editName" class="input-box" placeholder="ชื่อ">
+
+        <input type="number" id="editAge" class="input-box" placeholder="อายุ">
+
+        <select id="editGender" class="input-box">
+
+          <option value="">
+            เลือกเพศ
+          </option>
+
+          <option value="ชาย">
+            ชาย
+          </option>
+
+          <option value="หญิง">
+            หญิง
+          </option>
+
+          <option value="LGBTQ+">
+            LGBTQ+
+          </option>
+
+        </select>
+
+        <input type="text" id="editLocation" class="input-box" placeholder="สถานที่">
+
+        <h3 style="margin-top:25px;">
+          เกี่ยวกับฉัน
+        </h3>
+
+        <div class="tags profile-tags" id="aboutTags"></div>
+
+        <button class="primary-btn" id="saveProfileBtn">
+          บันทึกข้อมูล
+        </button>
+
+      </div>
+
+    </section>
+
+    <!-- NAVBAR -->
+    <nav class="navbar hidden" id="navbar">
+
+      <div class="nav-item active-nav" data-target="home">
+        🏠
+        <span>หน้าหลัก</span>
+      </div>
+
+      <div class="nav-item" data-target="activity">
+        📅
+        <span>กิจกรรม</span>
+      </div>
+
+      <div class="nav-item" data-target="chat">
+        💬
+        <span>แชท</span>
+      </div>
+
+      <div class="nav-item" data-target="profile">
+        👤
+        <span>โปรไฟล์</span>
+      </div>
+
+    </nav>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
